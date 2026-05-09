@@ -2,5 +2,4 @@
 Research into angular-manifold-routing
 
 
-Preprint available at: https://doi.org/10.5281/zenodo.19243034
-Second preprint: https://doi.org/10.5281/zenodo.19935276
+ORCID for papers published on this project (5 so far) - https://orcid.org/0009-0005-9758-5969
